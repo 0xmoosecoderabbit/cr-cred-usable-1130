@@ -1,5 +1,5 @@
 reviews:
   review_details: true
-  tools:
-    clippy:
-      enabled: true
+knowledge_base:
+  learnings:
+    approval_delay: 1
