@@ -1,2 +1,2 @@
-# cr-cred-usable-1130
-Credential usability fixture
+# cr-cred-usable
+warmup
